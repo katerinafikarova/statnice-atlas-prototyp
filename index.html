@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Státnicový atlas · prototyp</title>
+  <meta name="description" content="Prototyp studijní aplikace ke státnicím – lekce, kvízy a přehled témat.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%23002FA7'/><text x='50' y='72' font-size='64' text-anchor='middle' fill='%23FFE94A' font-family='Georgia' font-weight='700'>S</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Literata:opsz,wght@7..72,400..700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#/"><span class="brand-mark">S</span><span>Státnicový atlas</span><span class="proto">prototyp</span></a>
+    <nav class="nav" aria-label="Hlavní">
+      <a href="#/" data-nav="">Učit se</a>
+      <a href="#/prehled" data-nav="prehled">Přehled témat</a>
+      <a href="#/atlas" data-nav="atlas">Atlas</a>
+    </nav>
+    <button class="icon-btn" id="themeBtn" title="Světlý / tmavý režim">◐</button>
+  </header>
+  <main id="app" tabindex="-1"></main>
+  <script src="assets/data.js"></script>
+  <script src="assets/pics.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>
